@@ -1,0 +1,63 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Jesus",
+      "email": "Chucho@gmail.com",
+      "password": "$2b$10$8G4E.3RPbuh4O6M44m8G2uvClcNpCDjRzcFYk/dBYItmf6mCuka7m",
+      "rol": "admin",
+      "ubicacion": "Floresn",
+      "experiencia": "3 años"
+    },
+    {
+      "id": 2,
+      "nombre": "Abril",
+      "email": "Abril@gmail.com",
+      "password": "$2b$10$I5oM6tq1c4lQI28tLa9Pcu8.xfbhkf0y.s00IVEGlDWu9RJUxLDBW",
+      "rol": "user",
+      "ubicacion": "concordia",
+      "experiencia": "2 años"
+    },
+    {
+      "id": 3,
+      "nombre": "Augusto",
+      "email": "augus@gmail.com",
+      "password": "$2b$10$cPtxInjiw/FwtiJy2wtCkOpnkP83VkQxOt01FF1/YXsQhuWBVAR5C",
+      "rol": "user",
+      "ubicacion": "Belgrano",
+      "experiencia": "4 años"
+    },
+    {
+      "id": 4,
+      "nombre": "Charly",
+      "email": "charlyelmas@gmail.com",
+      "password": "$2b$10$vd4kBOLVasri3AYwnDEf9uUgQ4DhJKctpUSeLa8P2ZdFvLoUDbk.6",
+      "rol": "user",
+      "ubicacion": "Villa Devoto",
+      "experiencia": "3 años"
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Mouse Logitech G203",
+      "precio": 15000,
+      "stock": 10,
+      "categoria": "Periféricos"
+    },
+    {
+      "id": 2,
+      "nombre": "Auriculares Logictech G435",
+      "precio": 38000,
+      "stock": 20,
+      "categoria": "Periféricos"
+    },
+    {
+      "id": 3,
+      "nombre": "Joystcik ps5'",
+      "precio": 25000,
+      "stock": 20,
+      "categoria": "Periféricos"
+    }
+  ]
+}
